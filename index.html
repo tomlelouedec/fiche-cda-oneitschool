@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fiche synthèse – TP Concepteur Développeur d’Applications (Bac +3)</title>
+  <style>
+    :root{
+      --brand:#0f172a;
+      --accent:#2563eb;
+      --muted:#475569;
+      --bg:#ffffff;
+      --chip:#eef2ff;
+    }
+    html,body{margin:0;padding:0;background:var(--bg);color:#0b1220;font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, Cantarell, "Helvetica Neue", Arial, "Noto Sans";}
+    .page{max-width:900px;margin:40px auto;padding:32px 28px;border:1px solid #e5e7eb;border-radius:16px;box-shadow:0 6px 24px rgba(2,6,23,.06)}
+    header{display:flex;align-items:center;gap:20px;margin-bottom:16px}
+    .logo{width:120px;height:auto;border-radius:12px}
+    .title h1{margin:0;color:var(--brand);font-size:26px;line-height:1.15}
+    .sub{margin-top:6px;color:var(--muted);font-size:14px}
+    .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+    .chip{font-size:12px;background:var(--chip);color:#3730a3;border:1px solid #c7d2fe;padding:6px 10px;border-radius:999px}
+    .hr{height:1px;background:#e5e7eb;margin:20px 0}
+    section{margin:18px 0}
+    h2{font-size:18px;margin:0 0 10px;color:#0f172a}
+    p{margin:8px 0;font-size:14.5px;color:#0b1220}
+    ul{padding-left:18px;margin:8px 0}
+    li{margin:6px 0;font-size:14.5px}
+    .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+    .col-6{grid-column:span 6}
+    .col-4{grid-column:span 4}
+    .col-8{grid-column:span 8}
+    .card{border:1px solid #e5e7eb;border-radius:12px;padding:14px 14px;background:#fff}
+    .kpi{display:flex;gap:12px;flex-wrap:wrap}
+    .kpi .item{flex:1 1 180px;border:1px dashed #e2e8f0;border-radius:12px;padding:10px 12px}
+    .item b{display:block;margin-bottom:4px;font-size:13px;color:#0f172a}
+    .tagline{font-size:13px;color:var(--muted)}
+    .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+    .btn{display:inline-block;border-radius:10px;padding:10px 14px;border:1px solid #cbd5e1;text-decoration:none;font-size:14px}
+    .btn.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+    .list-tight li{margin:4px 0}
+    .muted{color:var(--muted)}
+    @media print{body{background:#fff}.page{box-shadow:none;border:none;margin:0;padding:0}.btn,.cta{display:none !important}}
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <img src="Logo_ONE_EDUCATION.png" alt="Logo One IT School" class="logo" />
+      <div class="title">
+        <h1>TP Concepteur Développeur d’Applications (Bac +3) – Alternance</h1>
+        <div class="sub">Session <b>novembre 2025 → décembre 2026</b> · École / CFA : <b>One IT School</b> · Rythme alternance : <b>4 jours entreprise / 1 jour formation</b></div>
+        <div class="chips">
+          <span class="chip">Développement applicatif</span>
+          <span class="chip">Architecture multicouche</span>
+          <span class="chip">API REST / GraphQL</span>
+          <span class="chip">DevOps · CI/CD</span>
+          <span class="chip">Sécurité · RGPD · OWASP</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="hr"></div>
+
+    <section>
+      <h2>1. Finalité du diplôme</h2>
+      <p>Former des développeurs capables de <b>concevoir, programmer, tester, déployer et maintenir</b> des applications web, mobiles ou logicielles sécurisées, en environnement professionnel et collaboratif, selon les standards du développement moderne.</p>
+    </section>
+
+    <section>
+      <h2>2. Niveau et prérequis</h2>
+      <div class="kpi">
+        <div class="item"><b>Niveau visé</b><span class="tagline">Bac +3 (niveau 6)</span></div>
+        <div class="item"><b>Contrat</b><span class="tagline">Apprentissage ou professionnalisation</span></div>
+        <div class="item"><b>Public</b><span class="tagline">Candidats orientés développement</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. Compétences clés développées (blocs)</h2>
+      <div class="grid">
+        <div class="col-4">
+          <div class="card">
+            <b>Bloc 1 · Développer une application sécurisée</b>
+            <ul class="list-tight">
+              <li>Programmation orientée objet (Java, Python, JS)</li>
+              <li>Gestion des accès et de l’authentification</li>
+              <li>Sécurité : RGPD, bonnes pratiques OWASP</li>
+              <li>Conception et modélisation de bases (SQL, NoSQL)</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-4">
+          <div class="card">
+            <b>Bloc 2 · Concevoir & développer une application multicouche</b>
+            <ul class="list-tight">
+              <li>Architecture MVC / micro-services</li>
+              <li>Frameworks : Spring Boot, Angular, Symfony / Node.js</li>
+              <li>Conception & développement d’API REST / GraphQL</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-4">
+          <div class="card">
+            <b>Bloc 3 · Préparer, tester, déployer & maintenir</b>
+            <ul class="list-tight">
+              <li>CI/CD : Git, Docker, intégration continue</li>
+              <li>Tests unitaires & fonctionnels, documentation</li>
+              <li>Déploiement cloud (AWS / Azure) & supervision</li>
+              <li>Maintenance corrective & évolutive</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>4. Méthodologies de travail</h2>
+      <ul>
+        <li><b>Agile (Scrum / Kanban)</b> : sprints, user stories, daily, rétrospectives</li>
+        <li><b>Cycle en V</b> pour les phases de conception et de tests</li>
+        <li><b>DevOps & CI/CD</b> pour automatiser les déploiements</li>
+        <li><b>Pair programming</b> & <b>revue de code</b></li>
+        <li><b>Gestion de projet</b> : planification, estimations, suivi, reporting, communication client</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. Environnements, langages & outils</h2>
+      <div class="grid">
+        <div class="col-6">
+          <div class="card">
+            <b>Langages</b>
+            <p>Java, Python, JavaScript, HTML5/CSS3, SQL</p>
+            <b>Frameworks</b>
+            <p>Spring Boot, Angular, Node.js, Symfony <span class="muted">(selon spécialisation)</span></p>
+            <b>Bases de données</b>
+            <p>MySQL, PostgreSQL, MongoDB</p>
+          </div>
+        </div>
+        <div class="col-6">
+          <div class="card">
+            <b>Outils</b>
+            <p>VS Code, Git / GitHub, Docker, Jira, Postman</p>
+            <b>Normes</b>
+            <p>RGPD, OWASP Top 10, accessibilité RGAA</p>
+            <b>Modélisation</b>
+            <p>UML, MERISE</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="hr"></div>
+
+    <section>
+      <p class="muted">Contact : Tom Le Louédec – <a href="mailto:tom.lelouedec@one-education.com">tom.lelouedec@one-education.com</a> – 07 43 39 05 74 · Dossier profils sur demande</p>
+      <div class="cta">
+        <a class="btn primary" href="https://www.one-it.school/formations/concepteur-developpeur-applications/">Accéder à la formation sur le site</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
